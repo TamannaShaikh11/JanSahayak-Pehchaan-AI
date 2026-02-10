@@ -1,0 +1,36 @@
+========================================
+  JanSahayak Pehchaan AI - Quick Start
+========================================
+
+BACKEND: Already Running ✓
+URL: http://localhost:8000
+
+FRONTEND: Needs to be started
+Follow these steps:
+
+1. Open Command Prompt (NOT PowerShell)
+   - Press Win + R
+   - Type: cmd
+   - Press Enter
+
+2. Navigate to frontend folder:
+   cd C:\Users\ASUS\Desktop\programs\AI\frontend
+
+3. Start the server:
+   npx vite
+
+4. Open your browser:
+   http://localhost:5173
+
+========================================
+
+That's it! Your app should now be running.
+
+Features:
+- Document Upload with OCR
+- Eligibility Checker
+- Voice Assistant
+- Dashboard
+- English/Hindi Toggle
+
+========================================

@@ -1,0 +1,111 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║         JanSahayak Pehchaan AI - HOW TO START                   ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+⚠️  IMPORTANT: DO NOT OPEN index.html DIRECTLY IN BROWSER!
+
+React apps need a development server to work properly.
+
+
+✅ CORRECT WAY TO START:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: Start Backend (if not already running)
+───────────────────────────────────────────────
+   Open Command Prompt and run:
+   
+   cd backend
+   venv\Scripts\activate
+   python -m uvicorn main:app --reload
+   
+   ✓ Backend will run on: http://localhost:8000
+
+
+STEP 2: Start Frontend
+───────────────────────────────────────────────
+   Option A - Using Batch File (Easiest):
+   
+      1. Go to: frontend folder
+      2. Double-click: start-frontend.bat
+      3. Wait for server to start
+   
+   Option B - Using Command Prompt:
+   
+      1. Open NEW Command Prompt (NOT PowerShell)
+      2. Run these commands:
+      
+         cd frontend
+         npx vite
+      
+      3. Wait for server to start
+
+
+STEP 3: Open in Browser
+───────────────────────────────────────────────
+   Open your web browser and go to:
+   
+   👉 http://localhost:5173
+   
+   You should see:
+   - Loading screen (2-3 seconds)
+   - Then the main dashboard
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔍 TROUBLESHOOTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: White screen after loading
+Solution: Make sure backend is running on port 8000
+
+Problem: "npx is not recognized"
+Solution: Install Node.js from https://nodejs.org/
+
+Problem: "Cannot find module 'vite'"
+Solution: Run "npm install" in frontend folder
+
+Problem: PowerShell execution policy error
+Solution: Use Command Prompt (cmd) instead of PowerShell
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 WHAT YOU SHOULD SEE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Loading Screen
+   - Purple gradient background
+   - Spinning loader
+   - "JanSahayak Pehchaan AI" text
+
+2. Main Application
+   - Dashboard with statistics
+   - Navigation tabs (Dashboard, Upload, Eligibility, Voice)
+   - Language selector (top right)
+   - Modern animated UI
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 QUICK REFERENCE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Frontend URL:  http://localhost:5173
+Backend URL:   http://localhost:8000
+API Docs:      http://localhost:8000/docs
+
+Start Frontend:  cd frontend && npx vite
+Start Backend:   cd backend && venv\Scripts\activate && uvicorn main:app --reload
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need more help? Check these files:
+- START-FRONTEND-GUIDE.md (detailed instructions)
+- STATUS.md (current project status)
+- frontend/README.md (frontend documentation)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

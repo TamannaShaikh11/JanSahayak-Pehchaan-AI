@@ -1,0 +1,81 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║         Create Desktop Shortcut - Instructions                   ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+
+Follow these steps to create a desktop shortcut for easy access:
+
+
+STEP 1: Locate the File
+───────────────────────────────────────────────
+   Find this file in your project folder:
+   
+   📁 OPEN-APP.bat
+
+
+STEP 2: Create Shortcut
+───────────────────────────────────────────────
+   1. Right-click on "OPEN-APP.bat"
+   2. Select "Send to" → "Desktop (create shortcut)"
+   
+   OR
+   
+   1. Right-click on "OPEN-APP.bat"
+   2. Select "Create shortcut"
+   3. Drag the shortcut to your Desktop
+
+
+STEP 3: Rename (Optional)
+───────────────────────────────────────────────
+   1. Right-click the shortcut on Desktop
+   2. Select "Rename"
+   3. Change to: "JanSahayak AI"
+
+
+STEP 4: Change Icon (Optional)
+───────────────────────────────────────────────
+   1. Right-click the shortcut
+   2. Select "Properties"
+   3. Click "Change Icon..."
+   4. Browse and select an icon
+   5. Click "OK"
+
+
+STEP 5: Use the Shortcut
+───────────────────────────────────────────────
+   Double-click the desktop shortcut to:
+   - Start the application
+   - Choose what to launch
+   - Open in browser
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ALTERNATIVE: Pin to Taskbar
+───────────────────────────────────────────────
+   1. Create desktop shortcut (steps above)
+   2. Right-click the shortcut
+   3. Select "Pin to taskbar"
+   4. Now you can launch from taskbar!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+QUICK ACCESS FILES:
+───────────────────────────────────────────────
+   
+   📄 OPEN-APP.bat          → Quick launcher menu
+   📄 HOW-TO-START.txt      → Simple instructions
+   📄 QUICK-START.md        → Detailed guide
+   📁 frontend/             → Frontend folder
+      └─ start-frontend.bat → Start frontend only
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Remember: Always use the batch files or launcher, never open 
+index.html directly in your browser!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
